@@ -22,13 +22,17 @@ https://www.dropbox.com/s/wjfc4300vxhthka/AlphaPod_Screens.jpg?dl=0
   
 ***
   
-_Feb 12_  
+_Aug 23_  
 **All Views Prototype**  
-(add prototype link here)  
+http://www.alphapodapp.com/app  
+
+_Aug 23_  
+**Augmented Reality Video**  
+https://www.dropbox.com/s/uvd7b42yax1f8b3/ar_gorilla.mp4?dl=0
   
-_Feb 1_  
-**Design Direction**  
-(add prototype link here)  
+_Aug 23_  
+**AlphaPod App Store**  
+https://alphapod.threadless.com
   
 ## UX  
   
