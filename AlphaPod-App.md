@@ -12,12 +12,9 @@ https://docs.google.com/spreadsheets/d/1CrD2J9wiDVEFy1ahcn_dRG6eVn2q-RXCnGsYVtUD
 **Scaling Redlines (As of 00/00)**  
 https://www.dropbox.com/s/kerp5bi0zyfe2pw/Tracker_specs.pdf?dl=0  
   
-**Cut Graphics - Android**  
+**Cut Graphics - Unity**  
 (add dropbox link here)  
-  
-**Cut Graphics - iOS**  
-(add dropbox link here)  
-  
+
 ## Design  
   
 **Design for Multiple Devices**  
