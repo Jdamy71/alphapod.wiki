@@ -17,7 +17,7 @@ https://www.dropbox.com/s/hwu2oi54si80ldk/AlphaPod_Specs.pdf?dl=0
 
 ## Design  
   
-**Design for Multiple Devices**  
+**Design Mockups**  
 https://www.dropbox.com/s/wjfc4300vxhthka/AlphaPod_Screens.jpg?dl=0 
   
 ***
