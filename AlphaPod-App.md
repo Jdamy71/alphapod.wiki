@@ -20,8 +20,8 @@ https://www.dropbox.com/s/kerp5bi0zyfe2pw/Tracker_specs.pdf?dl=0
   
 ## Design  
   
-**Design Master File**  
-https://sketch.cloud/s/0ApPe  
+**Design for Multiple Devices**  
+https://www.dropbox.com/s/wjfc4300vxhthka/AlphaPod_Screens.jpg?dl=0 
   
 ***
   
