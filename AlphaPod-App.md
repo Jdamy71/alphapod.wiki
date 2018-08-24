@@ -34,10 +34,5 @@ _Aug 23_
 **AlphaPod App Store**  
 https://alphapod.threadless.com
   
-## UX  
-  
-**UX Master File (Wires, App Map, User Flows)**  
-(add sketch file link here)  
-  
 ***
   
