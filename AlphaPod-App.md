@@ -23,7 +23,7 @@ https://www.dropbox.com/s/wjfc4300vxhthka/AlphaPod_Screens.jpg?dl=0
 ***
   
 _Aug 23_  
-**All Views Prototype**  
+**AlphaPod Prototype**  
 http://www.alphapodapp.com/app  
 
 _Aug 23_  
@@ -41,6 +41,3 @@ https://alphapod.threadless.com
   
 ***
   
-_Feb 1_  
-**Wireframe Prototype**  
-(add prototype link here)  
