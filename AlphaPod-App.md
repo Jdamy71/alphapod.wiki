@@ -15,6 +15,9 @@ https://www.dropbox.com/s/hwu2oi54si80ldk/AlphaPod_Specs.pdf?dl=0
 **Cut Graphics - Unity**  
 (add dropbox link here)  
 
+**Slack Channel**  
+alphapodapp.slack.com  
+
 ## Design  
   
 **Design Mockups**  
