@@ -1,4 +1,4 @@
-App for iOS (phones and tablets), Android (phones and tablets) and Apple TV. Landscape view only.
+App for iOS (phones and tablets), Android (phones and tablets) and Apple TV. Landscape view only for all devices.
 
 ## Specifications  
   
