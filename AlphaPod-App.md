@@ -1,4 +1,4 @@
-# App for iOS (phones and tablets), Android (phones and tablets) and Apple TV.
+## App for iOS (phones and tablets), Android (phones and tablets) and Apple TV.
 
 ## Specifications  
   
