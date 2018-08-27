@@ -2,14 +2,14 @@ App for iOS (phones and tablets), Android (phones and tablets) and Apple TV. Lan
 
 ## Specifications  
   
+**Different Screens Flow**  
+https://www.dropbox.com/s/hwu2oi54si80ldk/AlphaPod_Specs.pdf?dl=0 
+
 **Pod Animation Spec**  
 https://www.dropbox.com/s/o9yhxraslu5xowc/pod_spec.pdf?dl=0
 
 **Gorilla Animation Spec**  
-https://www.dropbox.com/s/hudrdg3fmgp2u47/gorilla_spec.pdf?dl=0
-  
-**Different Screens Flow**  
-https://www.dropbox.com/s/hwu2oi54si80ldk/AlphaPod_Specs.pdf?dl=0  
+https://www.dropbox.com/s/hudrdg3fmgp2u47/gorilla_spec.pdf?dl=0 
   
 **Assets - Unity**  
 https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0 
