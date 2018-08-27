@@ -2,9 +2,8 @@ App for iOS (phones and tablets), Android (phones and tablets) and Apple TV. Lan
 
 ## Specifications  
   
-**Style Sheet (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1MwYlJaCeEpuRCQBf8hE6SqVtI3Z5byrir1fUakAkZwI/edit?usp=sharing  
-_(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
+**Pod Animation Spec**  
+https://www.dropbox.com/s/o9yhxraslu5xowc/pod_spec.pdf?dl=0
 
 **Gorilla Animation Spec**  
 https://www.dropbox.com/s/hudrdg3fmgp2u47/gorilla_spec.pdf?dl=0
