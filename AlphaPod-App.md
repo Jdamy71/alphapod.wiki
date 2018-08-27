@@ -14,6 +14,9 @@ https://www.dropbox.com/s/hudrdg3fmgp2u47/gorilla_spec.pdf?dl=0
 **Assets - Unity**  
 https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0 
 
+**Pivotal Tracker** 
+https://www.pivotaltracker.com/n/projects/2192958
+
 **Slack Channel**  
 https://join.slack.com/t/alphapodapp/signup  
 
