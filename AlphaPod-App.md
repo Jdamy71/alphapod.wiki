@@ -17,6 +17,9 @@ https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0
 **Assets - Sounds**  
 https://www.dropbox.com/sh/9zpxq3zm68q6qti/AACZUmv38QOwyUdOuoWyq8V6a?dl=0
 
+**Fonts**  
+https://www.dropbox.com/s/sgx6esxp3pmfn7q/Font_Specs.ai?dl=0
+
 **Pivotal Tracker**  
 https://www.pivotaltracker.com/n/projects/2192958  
 
