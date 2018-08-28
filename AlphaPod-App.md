@@ -11,7 +11,7 @@ https://www.dropbox.com/s/o9yhxraslu5xowc/pod_spec.pdf?dl=0
 **Gorilla Animation Specs**  
 https://www.dropbox.com/s/hudrdg3fmgp2u47/gorilla_spec.pdf?dl=0 
   
-**Assets - Unity**  
+**Assets - Images**  
 https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0 
 
 **Assets - Sounds**  
