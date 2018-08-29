@@ -14,9 +14,6 @@ https://www.dropbox.com/s/hudrdg3fmgp2u47/gorilla_spec.pdf?dl=0
 **Assets - Images**  
 https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0 
 
-**Assets - Sounds**  
-https://www.dropbox.com/sh/9zpxq3zm68q6qti/AACZUmv38QOwyUdOuoWyq8V6a?dl=0
-
 **Fonts**  
 https://www.dropbox.com/s/sgx6esxp3pmfn7q/Font_Specs.ai?dl=0
 
@@ -44,6 +41,9 @@ https://alphapod.threadless.com
   
 **FX**  
 https://www.dropbox.com/s/vppwflh5vxflpt5/Sound_Specs.pdf?dl=0
+
+**Assets - Sounds**  
+https://www.dropbox.com/sh/9zpxq3zm68q6qti/AACZUmv38QOwyUdOuoWyq8V6a?dl=0
   
 ***
   
