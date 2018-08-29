@@ -17,6 +17,9 @@ https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0
 **Fonts**  
 https://www.dropbox.com/s/sgx6esxp3pmfn7q/Font_Specs.ai?dl=0
 
+**Colors**  
+https://www.dropbox.com/s/5jhxey8b4cjsd9l/Color_Specs.pdf?dl=0
+
 **Pivotal Tracker**  
 https://www.pivotaltracker.com/n/projects/2192958  
 
