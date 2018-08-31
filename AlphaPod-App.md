@@ -2,7 +2,7 @@ App for iOS (phones and tablets), Android (phones and tablets) and Apple TV. Lan
 
 ## Specifications  
   
-**Prototype Specs**  
+**Prototype Flow**  
 https://www.dropbox.com/s/hwu2oi54si80ldk/AlphaPod_Specs.pdf?dl=0 
 
 **Pod Animation Specs**  
