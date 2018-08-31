@@ -29,7 +29,7 @@ https://join.slack.com/t/alphapodapp/signup
 ## Design  
   
 **Design Mockups**  
-https://www.dropbox.com/s/wjfc4300vxhthka/AlphaPod_Screens.jpg?dl=0 
+https://www.dropbox.com/s/r6huwlpqa3u2l46/AlphaPod_Mockups.pdf?dl=0 
   
 **AlphaPod Prototype**  
 http://www.alphapodapp.com/app  
