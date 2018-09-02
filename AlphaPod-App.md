@@ -5,11 +5,11 @@ App for iOS (phones and tablets), Android (phones and tablets) and Apple TV. Lan
 **Prototype Flow**  
 https://www.dropbox.com/s/hwu2oi54si80ldk/AlphaPod_Specs.pdf?dl=0
 
-**Pod Animation Specs**  
-https://www.dropbox.com/s/o9yhxraslu5xowc/pod_spec.pdf?dl=0
-
 **Gorilla Animation Specs**  
-https://www.dropbox.com/s/hudrdg3fmgp2u47/gorilla_spec.pdf?dl=0 
+https://www.dropbox.com/s/joul6v2wpw335dg/Gorilla_Specs.pdf?dl=0
+
+**Pod Animation Specs**  
+https://www.dropbox.com/s/qh33rk1ane7y3vn/Pod_Specs.pdf?dl=0
   
 **Assets - Images**  
 https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0 
