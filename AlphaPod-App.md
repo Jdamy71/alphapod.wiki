@@ -42,7 +42,7 @@ https://alphapod.threadless.com
 
 ## Sound  
   
-**FX**  
+**FX Specs**  
 https://www.dropbox.com/s/vppwflh5vxflpt5/Sound_Specs.pdf?dl=0
 
 **Assets - Sounds**  
