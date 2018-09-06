@@ -14,6 +14,9 @@ https://www.dropbox.com/s/qh33rk1ane7y3vn/Pod_Specs.pdf?dl=0
 **Assets - Images**  
 https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0 
 
+**Size - Specs**  
+https://www.dropbox.com/s/jv48t2re4ik6i1e/Size%20Specs.pdf?dl=0
+
 **Fonts**  
 https://www.dropbox.com/s/sgx6esxp3pmfn7q/Font_Specs.ai?dl=0
 
