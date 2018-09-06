@@ -9,10 +9,7 @@ https://www.dropbox.com/s/hwu2oi54si80ldk/AlphaPod_Specs.pdf?dl=0
 https://www.dropbox.com/s/joul6v2wpw335dg/Gorilla_Specs.pdf?dl=0
 
 **Pod Animation Specs**  
-https://www.dropbox.com/s/qh33rk1ane7y3vn/Pod_Specs.pdf?dl=0
-  
-**Assets - Images**  
-https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0 
+https://www.dropbox.com/s/qh33rk1ane7y3vn/Pod_Specs.pdf?dl=0 
 
 **Size - Specs**  
 https://www.dropbox.com/s/jv48t2re4ik6i1e/Size%20Specs.pdf?dl=0
@@ -22,6 +19,9 @@ https://www.dropbox.com/s/sgx6esxp3pmfn7q/Font_Specs.ai?dl=0
 
 **Colors**  
 https://www.dropbox.com/s/5jhxey8b4cjsd9l/Color_Specs.pdf?dl=0
+
+**Assets - Images**  
+https://www.dropbox.com/sh/6yiqctw7i9smbnk/AAAiNA1b9XfHcKvweBtvLqEya?dl=0
 
 **Pivotal Tracker**  
 https://www.pivotaltracker.com/n/projects/2192958  
