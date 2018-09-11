@@ -35,7 +35,10 @@ https://join.slack.com/t/alphapodapp/signup
 https://www.dropbox.com/s/r6huwlpqa3u2l46/AlphaPod_Mockups.pdf?dl=0 
   
 **AlphaPod Prototype**  
-http://www.alphapodapp.com/app  
+http://www.alphapodapp.com/app/  
+
+**AlphaPod AR Prototype**  
+http://www.alphapodapp.com/ar/  
 
 **Augmented Reality Video**  
 https://www.dropbox.com/s/uvd7b42yax1f8b3/ar_gorilla.mp4?dl=0
